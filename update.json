@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 723,
-    "versionName": "0.7.23",
+    "versionCode": 724,
+    "versionName": "0.7.24",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.23/calendar-0.7.23.apk",
-    "sha256": "4da24a928b68fd422ca3cf088403dd7f545a01c9cf421c982d9eba30c7ae8aed",
-    "releaseNotes": "・予定を作る・変えるときのカレンダーの選択肢に、メニューで非表示にしたカレンダーを出さないようにしました（いまの予定が入っているカレンダーは残します）",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.24/calendar-0.7.24.apk",
+    "sha256": "33520491a3d737e3951a68ea7dc68811f9841caba27a00302a4dd8312a9760d7",
+    "releaseNotes": "写真を撮って添付できるようにしました：\n・予定の入力画面：「写真を撮って添付」（保存すると Google ドライブに送って添付）\n・予定の詳細：［写真を撮る］（撮ったらすぐ添付）\n・スマホのカメラアプリを使うので、カメラの許可はいりません。撮った写真は「予定の日付_予定名_写真_撮影日時.jpg」という名前で保存されます",
     "mandatory": false,
-    "publishedAt": "2026-11-20T13:51:18+00:00"
+    "publishedAt": "2026-11-27T14:32:00+00:00"
   }
 }
