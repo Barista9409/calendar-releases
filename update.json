@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 725,
-    "versionName": "0.7.25",
+    "versionCode": 726,
+    "versionName": "0.7.26",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.25/calendar-0.7.25.apk",
-    "sha256": "a167c02e16ab0a689950e841cf23eb1614a33807f42166cf4ddb8197ef227829",
-    "releaseNotes": "ほかのアプリから共有して予定を作れるようにしました：\n・写真やPDFなどを共有 →「Calendar（予定に追加）」を選ぶと、「新しい予定を作る」「今ある予定に添付」を選べます\n・新しい予定を作ると、ファイルを付けた状態で入力画面が開き、［保存］で Google ドライブに送って添付します\n・複数のファイルをまとめて共有できます。共有に件名や本文があれば、予定名と説明に入ります",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.26/calendar-0.7.26.apk",
+    "sha256": "96cf75f3469e6a836dac2bf432acf5c769eb6fd7e1f9c0908da1e927d0c0a29d",
+    "releaseNotes": "共有から予定を作るときの不具合を直しました：\n・学校の連絡アプリなど、PDF そのものではなくダウンロード用のリンクを共有するアプリでも、受け取ってすぐダウンロードして添付するようにしました\n・予定名はファイル名（拡張子なし）になり、使い捨てのリンクは説明に入れません\n・ふつうのウェブページを共有したときは、今までどおりリンクを説明に入れます",
     "mandatory": false,
-    "publishedAt": "2026-12-01T08:56:11+00:00"
+    "publishedAt": "2026-12-01T09:28:42+00:00"
   }
 }
