@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 724,
-    "versionName": "0.7.24",
+    "versionCode": 725,
+    "versionName": "0.7.25",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.24/calendar-0.7.24.apk",
-    "sha256": "33520491a3d737e3951a68ea7dc68811f9841caba27a00302a4dd8312a9760d7",
-    "releaseNotes": "写真を撮って添付できるようにしました：\n・予定の入力画面：「写真を撮って添付」（保存すると Google ドライブに送って添付）\n・予定の詳細：［写真を撮る］（撮ったらすぐ添付）\n・スマホのカメラアプリを使うので、カメラの許可はいりません。撮った写真は「予定の日付_予定名_写真_撮影日時.jpg」という名前で保存されます",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.25/calendar-0.7.25.apk",
+    "sha256": "a167c02e16ab0a689950e841cf23eb1614a33807f42166cf4ddb8197ef227829",
+    "releaseNotes": "ほかのアプリから共有して予定を作れるようにしました：\n・写真やPDFなどを共有 →「Calendar（予定に追加）」を選ぶと、「新しい予定を作る」「今ある予定に添付」を選べます\n・新しい予定を作ると、ファイルを付けた状態で入力画面が開き、［保存］で Google ドライブに送って添付します\n・複数のファイルをまとめて共有できます。共有に件名や本文があれば、予定名と説明に入ります",
     "mandatory": false,
-    "publishedAt": "2026-11-27T14:32:00+00:00"
+    "publishedAt": "2026-12-01T08:56:11+00:00"
   }
 }
