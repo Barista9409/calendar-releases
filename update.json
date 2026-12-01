@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 726,
-    "versionName": "0.7.26",
+    "versionCode": 727,
+    "versionName": "0.7.27",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.26/calendar-0.7.26.apk",
-    "sha256": "96cf75f3469e6a836dac2bf432acf5c769eb6fd7e1f9c0908da1e927d0c0a29d",
-    "releaseNotes": "共有から予定を作るときの不具合を直しました：\n・学校の連絡アプリなど、PDF そのものではなくダウンロード用のリンクを共有するアプリでも、受け取ってすぐダウンロードして添付するようにしました\n・予定名はファイル名（拡張子なし）になり、使い捨てのリンクは説明に入れません\n・ふつうのウェブページを共有したときは、今までどおりリンクを説明に入れます",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.27/calendar-0.7.27.apk",
+    "sha256": "ec6a5d994eac97758961a55993b67e20930624ce564327cf2187eb8daf22617d",
+    "releaseNotes": "共有から予定を作るとき：\n・共有されたリンクからファイルを受け取れなかったときは、理由（リンクの期限切れなど）とどうすればよいかを、共有の画面に表示します\n・受け取れなかったリンクは、予定の説明に入れません",
     "mandatory": false,
-    "publishedAt": "2026-12-01T09:28:42+00:00"
+    "publishedAt": "2026-12-01T10:07:00+00:00"
   }
 }
