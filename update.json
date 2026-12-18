@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 731,
-    "versionName": "0.7.31",
+    "versionCode": 732,
+    "versionName": "0.7.32",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.31/calendar-0.7.31.apk",
-    "sha256": "82aba954328c6c0ba45a60ba446007ea9231012ddae00fb8fee31c28961f257a",
-    "releaseNotes": "予定のカレンダーを変えたとき、Google カレンダーでは元のカレンダーのままになり、このアプリから予定が消えていたのを直しました（移し先に作り直して、元を削除します）。",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.32/calendar-0.7.32.apk",
+    "sha256": "c477de5a7225a6121db983fc210990a33a4ed68536979beadd198f91b4ab1769",
+    "releaseNotes": "Google にあるのにスマホに同期されていないカレンダーを、アプリを開いたときに自動で同期するようにしました（そのカレンダーの予定が出なかったのを防ぎます）。",
     "mandatory": false,
-    "publishedAt": "2026-12-18T20:56:00+00:00"
+    "publishedAt": "2026-12-18T21:17:12+00:00"
   }
 }
