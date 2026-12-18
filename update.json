@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 728,
-    "versionName": "0.7.28",
+    "versionCode": 729,
+    "versionName": "0.7.29",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.28/calendar-0.7.28.apk",
-    "sha256": "747987d38d0e46d3aef34d0b2be7fcec11be56a3a51a097cebf1b3bdd7ed7816",
-    "releaseNotes": "・設定 →「同期」に「予定が出ないときに調べる」を追加しました。Google カレンダーには出るのにこのアプリに出ない予定の名前を入れると、スマホのカレンダーのデータに入っているかと、出ない理由を表示します\n・「スマホにあるカレンダーを見る」で、スマホに入っているカレンダーをすべて確認できます",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.29/calendar-0.7.29.apk",
+    "sha256": "03f36d8484ce938806918eedfaa1a0f5992e4d832a8772b49d98af3484a3ed52",
+    "releaseNotes": "同期が止まらないようにしました：\n・アプリを開いたときに、Google アカウントのカレンダー同期がオフになっていたら、自動でオンにします（オンにしたときは一度だけお知らせします）\n・オンにできないときは「同期が止まっています」と赤く表示し、［直す］で直せます。これまで誤って「同期できています」と出ていたのを直しました\n・このアプリから確かめられないアカウントがあるときは、最初に一度だけアカウントを選んでもらい、その後は自動でオンにします\n・「スマホの同期の設定を開く」が開かない問題を直しました",
     "mandatory": false,
-    "publishedAt": "2026-12-18T08:51:11+00:00"
+    "publishedAt": "2026-12-18T09:44:21+00:00"
   }
 }
