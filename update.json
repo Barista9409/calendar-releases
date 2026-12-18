@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 729,
-    "versionName": "0.7.29",
+    "versionCode": 730,
+    "versionName": "0.7.30",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.29/calendar-0.7.29.apk",
-    "sha256": "03f36d8484ce938806918eedfaa1a0f5992e4d832a8772b49d98af3484a3ed52",
-    "releaseNotes": "同期が止まらないようにしました：\n・アプリを開いたときに、Google アカウントのカレンダー同期がオフになっていたら、自動でオンにします（オンにしたときは一度だけお知らせします）\n・オンにできないときは「同期が止まっています」と赤く表示し、［直す］で直せます。これまで誤って「同期できています」と出ていたのを直しました\n・このアプリから確かめられないアカウントがあるときは、最初に一度だけアカウントを選んでもらい、その後は自動でオンにします\n・「スマホの同期の設定を開く」が開かない問題を直しました",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.30/calendar-0.7.30.apk",
+    "sha256": "ddbf86ae5d84e816229eb27481ce561af5e8c38c0510b4bd218133738f27b05c",
+    "releaseNotes": "スマホの設定では同期がオンで動いているのに、赤い「同期が止まっています」が出続けていたのを直しました。",
     "mandatory": false,
-    "publishedAt": "2026-12-18T09:44:21+00:00"
+    "publishedAt": "2026-12-18T15:35:20+00:00"
   }
 }
