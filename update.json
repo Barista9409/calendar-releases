@@ -1,12 +1,12 @@
 {
   "latest": {
-    "versionCode": 733,
-    "versionName": "0.7.33",
+    "versionCode": 734,
+    "versionName": "0.7.34",
     "minSdk": 26,
-    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.33/calendar-0.7.33.apk",
-    "sha256": "4e8c7c7afc3f2fd1aa1f48b376e2c13c15fa8021f1993887396622cf8779af44",
-    "releaseNotes": "・Google カレンダーで直した予定が反映されないことがある問題を修正\n・［今すぐ同期］、下に引っぱって更新、ウィジェットの見出しタップで、Google の変更も受け取るように\n・アプリに戻ったときも、Google の変更をすぐ取りに行くように\n・開いたままの予定の詳細も、届いた内容に変わるように",
+    "apkUrl": "https://github.com/barista9409/calendar-releases/releases/download/v0.7.34/calendar-0.7.34.apk",
+    "sha256": "f6b5e57373e755df06802bca00f8e15887c501cbbf9456549ce6ec4f23bbe9cc",
+    "releaseNotes": "・日のウィジェットが更新されない問題を修正（予定が多いとき、アプリが閉じているとき）\n・日のウィジェットから、終わった予定が早めに消えるように修正\n・予定がとても多いときは、日のウィジェットに出す日数を自動で減らします",
     "mandatory": false,
-    "publishedAt": "2026-12-26T08:02:53+00:00"
+    "publishedAt": "2027-01-02T14:19:30+00:00"
   }
 }
